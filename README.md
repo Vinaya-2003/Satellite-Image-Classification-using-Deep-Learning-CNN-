@@ -1,8 +1,8 @@
-Overview
+Overview:
 
 This project focuses on classifying satellite images into different land categories using a Convolutional Neural Network (CNN). The model is trained to identify patterns in images and classify them into predefined classes.
 
-Objective
+Objective:
 
 To build a deep learning model that can automatically classify satellite images into:
 
@@ -11,7 +11,7 @@ Green Area
 Desert
 Cloudy
 
-Technologies Used
+Technologies Used:
 
 Python
 NumPy
@@ -20,7 +20,7 @@ Matplotlib & Seaborn
 Scikit-learn
 TensorFlow / Keras
 
-Dataset Structure
+Dataset Structure:
 
 data/
 │
@@ -31,7 +31,7 @@ data/
 
 Each folder contains images belonging to a specific class.
 
-Workflow
+Workflow:
 
 1. Data Loading
 Images loaded using glob
@@ -56,19 +56,19 @@ Accuracy Score
 Classification Report
 Confusion Matrix
 
-Results
+Results:
 
 Model successfully classifies satellite images into 4 categories
 Performance evaluated using accuracy and classification metrics
 
-Future Improvements
+Future Improvements:
 
 Use larger dataset
 Apply data augmentation
 Try advanced architectures (ResNet, VGG16)
 Hyperparameter tuning
 
-Use Cases
+Use Cases:
 
 Environmental monitoring
 Land classification
